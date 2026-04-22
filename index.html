@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <b id="dashboard-title">SMART EVENT DASHBOARD</b>
+
+<div id="eventDashboard">
+  <div id="leftBox">
+    <form id="eventForm" onsubmit="eventSubmitHandler(event)">
+      <b class="form-heading">Add New Event </b>
+      <label>Title</label>
+      <input type="text" name="title"/>
+      <label>Date</label>
+      <input type="date" name="date"/>
+      <label>Categories</label>
+      <select name="categories">
+        <option>social</option>
+        <option>Meetup</option>
+        <option>Hackathon</option>
+        <option>Seminar</option>
+        <option>Webinar</option>
+      </select>
+      <label >Description</label>
+      <textarea name="description"></textarea>
+      <button type="submit">Add Event</button>
+    </form>
+  </div>
+  <div id="rightBox">
+    <div class="event container">
+      <b class="my-events-heading">My Events</b>
+
+      <div id="event list" class="event list">
+
+        <button class="event-btn">Clear All Events</button>
+        <button class="event-btn">Add Sample Events</button>
+        <p class="placeholder" >No events added yet</p>
+      </div>
+
+    </div>
+  </div>
+</div>
+<script src="./script.js"></script>
+</body>
+</html>

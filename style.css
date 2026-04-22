@@ -1,0 +1,87 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: beige;
+  color: black;
+}
+
+#dashboard-title {
+  display: flex;
+  justify-content: center;
+  color: black;
+  margin: 20px;
+  padding: 5px;
+  font-size: x-large;
+}
+
+#eventDashboard {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+#eventForm {
+  display: flex;
+  flex-direction: column;
+  border: 2px solid black;
+  width: 300px;
+  padding: 20px;
+  gap: 5px;
+  height: 400px;
+  justify-content: space-between;
+  background-color: white;
+}
+
+#eventForm .form-heading {
+  color: black;
+}
+
+#eventForm button[type="submit"] {
+  background-color: rgb(9, 9, 10);
+  color: white;
+}
+
+#rightBox {
+  border: 2px solid black;
+  width: 500px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+  height: 400px;
+  background-color: white;
+}
+
+.my-events-heading {
+  color: black;
+}
+
+.event-btn {
+  background-color: black;
+  color: white;
+}
+
+.eachList {
+  border: 2px solid black;
+  height: 100px;
+  width: 200px;
+  position: relative;
+}
+
+.delBtn {
+  position: absolute;
+  right: 5px;
+  top: 0px;
+  background-color: red;
+  color: white;
+}
+
+button {
+  margin-top: 15px;
+  cursor: pointer;
+}
